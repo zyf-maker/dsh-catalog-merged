@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T13:11:44.108Z",
+  "updated": "2026-12-29T20:12:40.463Z",
   "note": "Evidence for category discovery. `automatic` entries were created by the pipeline; `promotable` entries need a human to add them to category-labels.json with \"promote\": true, because measurement showed cross-cutting tokens describe what a plugin integrates with rather than what it is.",
   "thresholds": {
     "leftoverMinMembers": 25,
@@ -14,13 +14,13 @@
   },
   "counts": {
     "automatic": 0,
-    "promotable": 24,
-    "belowThreshold": 36
+    "promotable": 23,
+    "belowThreshold": 37
   },
   "candidates": [
     {
       "term": "codex",
-      "members": 482,
+      "members": 508,
       "leftover": 3,
       "spread": 18,
       "share": 0.006,
@@ -30,20 +30,20 @@
       "qualifies": "promotable",
       "why": "spans 18 categories; promote by hand if it names a subject",
       "samples": [
+        "dsh-together",
         "dsh-codex-peer",
-        "dsh-codex-adapter",
-        "dsh-codex-rail"
+        "dsh-codex-adapter"
       ]
     },
     {
       "term": "management",
-      "members": 441,
+      "members": 459,
       "leftover": 10,
       "spread": 18,
-      "share": 0.023,
+      "share": 0.022,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 441/18)",
+      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 459/18)",
       "samples": [
         "dsh-model-management",
         "dsh-llm-governor",
@@ -52,7 +52,7 @@
     },
     {
       "term": "claude",
-      "members": 347,
+      "members": 375,
       "leftover": 1,
       "spread": 18,
       "share": 0.003,
@@ -62,20 +62,20 @@
       "qualifies": "promotable",
       "why": "spans 18 categories; promote by hand if it names a subject",
       "samples": [
+        "dsh-together",
         "dsh-claude-widget",
-        "dsh-TUI",
-        "dsh-claude-project-ui"
+        "dsh-TUI"
       ]
     },
     {
       "term": "video",
-      "members": 271,
+      "members": 284,
       "leftover": 10,
       "spread": 18,
-      "share": 0.037,
+      "share": 0.035,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 271/18)",
+      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 284/18)",
       "samples": [
         "ai-video-studio",
         "dsh-edu-video",
@@ -84,10 +84,10 @@
     },
     {
       "term": "opencode",
-      "members": 269,
-      "leftover": 3,
+      "members": 279,
+      "leftover": 2,
       "spread": 16,
-      "share": 0.011,
+      "share": 0.007,
       "channels": [
         "cross-cutting"
       ],
@@ -96,30 +96,15 @@
       "samples": [
         "dsh-opencode-TUI",
         "dsh-opencode-classic-sidebar",
-        "dsh-opencode-routing"
-      ]
-    },
-    {
-      "term": "workbench",
-      "members": 257,
-      "leftover": 11,
-      "spread": 19,
-      "share": 0.043,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 11) or >=120 members across >=6 categories (has 257/19)",
-      "samples": [
-        "dsh-workbench-plus",
-        "dsh-andy-workbench",
-        "dsh-fps-workbench"
+        "dsh-design-studio"
       ]
     },
     {
       "term": "preset",
-      "members": 253,
+      "members": 270,
       "leftover": 3,
       "spread": 17,
-      "share": 0.012,
+      "share": 0.011,
       "channels": [
         "cross-cutting"
       ],
@@ -132,14 +117,46 @@
       ]
     },
     {
-      "term": "control",
-      "members": 230,
-      "leftover": 8,
-      "spread": 18,
-      "share": 0.035,
+      "term": "workbench",
+      "members": 268,
+      "leftover": 10,
+      "spread": 19,
+      "share": 0.037,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 8) or >=120 members across >=6 categories (has 230/18)",
+      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 268/19)",
+      "samples": [
+        "dsh-lean-workbench",
+        "dsh-workbench-plus",
+        "dsh-andy-workbench"
+      ]
+    },
+    {
+      "term": "nodejs",
+      "members": 252,
+      "leftover": 5,
+      "spread": 18,
+      "share": 0.02,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 18 categories; promote by hand if it names a subject",
+      "samples": [
+        "chat-in-dsh",
+        "workbuddy-to-dsh",
+        "dsh-mnemosyne-memory"
+      ]
+    },
+    {
+      "term": "control",
+      "members": 239,
+      "leftover": 8,
+      "spread": 18,
+      "share": 0.033,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 8) or >=120 members across >=6 categories (has 239/18)",
       "samples": [
         "dsh-remote-control",
         "dsh-harness-chat-control",
@@ -147,31 +164,16 @@
       ]
     },
     {
-      "term": "nodejs",
-      "members": 225,
-      "leftover": 5,
-      "spread": 18,
-      "share": 0.022,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 225/18)",
-      "samples": [
-        "dsh-mnemosyne-memory",
-        "dsh-craft-anything",
-        "dsh-rofm"
-      ]
-    },
-    {
       "term": "delete",
-      "members": 219,
-      "leftover": 0,
-      "spread": 10,
-      "share": 0,
+      "members": 231,
+      "leftover": 1,
+      "spread": 11,
+      "share": 0.004,
       "channels": [
         "cross-cutting"
       ],
       "qualifies": "promotable",
-      "why": "spans 10 categories; promote by hand if it names a subject",
+      "why": "spans 11 categories; promote by hand if it names a subject",
       "samples": [
         "dsh-session-delete",
         "dsh-bulk-session-delete",
@@ -180,13 +182,13 @@
     },
     {
       "term": "conversation",
-      "members": 195,
+      "members": 199,
       "leftover": 5,
       "spread": 16,
-      "share": 0.026,
+      "share": 0.025,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 195/16)",
+      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 199/16)",
       "samples": [
         "dsh-conversation-find",
         "dsh-conversation-map",
@@ -194,8 +196,72 @@
       ]
     },
     {
+      "term": "proxy",
+      "members": 197,
+      "leftover": 19,
+      "spread": 15,
+      "share": 0.096,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 19) or >=120 members across >=6 categories (has 197/15)",
+      "samples": [
+        "dsh-gemini-proxy",
+        "DSH-Official-WorkBuddy-Credit-Proxy",
+        "dsh-model"
+      ]
+    },
+    {
+      "term": "javascript",
+      "members": 194,
+      "leftover": 3,
+      "spread": 18,
+      "share": 0.015,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 18 categories; promote by hand if it names a subject",
+      "samples": [
+        "dsh-commandcode-quota",
+        "dsh-chatgpt-sub",
+        "dsh-devtoolbox"
+      ]
+    },
+    {
+      "term": "reasoning",
+      "members": 193,
+      "leftover": 3,
+      "spread": 17,
+      "share": 0.016,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 17 categories; promote by hand if it names a subject",
+      "samples": [
+        "dsh-chinese-reasoning",
+        "dsh-reasoning-effort",
+        "dsh-reasoning-language"
+      ]
+    },
+    {
+      "term": "restart",
+      "members": 192,
+      "leftover": 4,
+      "spread": 14,
+      "share": 0.021,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 192/14)",
+      "samples": [
+        "dsh-restart-foot",
+        "dsh-restart-button",
+        "dsh-quick-restart"
+      ]
+    },
+    {
       "term": "composer",
-      "members": 188,
+      "members": 190,
       "leftover": 3,
       "spread": 17,
       "share": 0.016,
@@ -211,80 +277,14 @@
       ]
     },
     {
-      "term": "restart",
-      "members": 188,
-      "leftover": 3,
-      "spread": 14,
-      "share": 0.016,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 14 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-restart-foot",
-        "dsh-restart-button",
-        "dsh-quick-restart"
-      ]
-    },
-    {
-      "term": "javascript",
-      "members": 186,
-      "leftover": 3,
-      "spread": 17,
-      "share": 0.016,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 17 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-commandcode-quota",
-        "dsh-devtoolbox",
-        "dsh-craft-anything"
-      ]
-    },
-    {
-      "term": "proxy",
-      "members": 186,
-      "leftover": 16,
-      "spread": 15,
-      "share": 0.086,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 16) or >=120 members across >=6 categories (has 186/15)",
-      "samples": [
-        "DSH-Official-WorkBuddy-Credit-Proxy",
-        "dsh-provider-proxy",
-        "dsh-http-proxy"
-      ]
-    },
-    {
-      "term": "reasoning",
-      "members": 186,
-      "leftover": 3,
-      "spread": 16,
-      "share": 0.016,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 16 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-chinese-reasoning",
-        "dsh-reasoning-effort",
-        "dsh-reasoning-language"
-      ]
-    },
-    {
       "term": "chinese",
-      "members": 178,
+      "members": 188,
       "leftover": 10,
       "spread": 19,
-      "share": 0.056,
+      "share": 0.053,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 178/19)",
+      "why": "needs >=25 unclassified (has 10) or >=120 members across >=6 categories (has 188/19)",
       "samples": [
         "dsh-chinese-thinking-mode",
         "dsh-chinese-reasoning",
@@ -292,14 +292,31 @@
       ]
     },
     {
+      "term": "system",
+      "members": 182,
+      "leftover": 2,
+      "spread": 17,
+      "share": 0.011,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 17 categories; promote by hand if it names a subject",
+      "samples": [
+        "dsh-system-monitor",
+        "dsh-ui-ux-pro-max",
+        "dsh-system-monitor"
+      ]
+    },
+    {
       "term": "sync",
-      "members": 174,
+      "members": 178,
       "leftover": 5,
       "spread": 17,
-      "share": 0.029,
+      "share": 0.028,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 174/17)",
+      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 178/17)",
       "samples": [
         "dsh-annotate-sync",
         "dsh-deepseek-web-sync",
@@ -307,33 +324,16 @@
       ]
     },
     {
-      "term": "system",
-      "members": 173,
-      "leftover": 2,
-      "spread": 16,
-      "share": 0.012,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 16 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-system-monitor",
-        "dsh-system-monitor",
-        "dsh-system-monitor"
-      ]
-    },
-    {
       "term": "window",
-      "members": 173,
+      "members": 178,
       "leftover": 2,
-      "spread": 16,
-      "share": 0.012,
+      "spread": 17,
+      "share": 0.011,
       "channels": [
         "cross-cutting"
       ],
       "qualifies": "promotable",
-      "why": "spans 16 categories; promote by hand if it names a subject",
+      "why": "spans 17 categories; promote by hand if it names a subject",
       "samples": [
         "dsh-pin-window",
         "dsh-window-drag",
@@ -342,7 +342,7 @@
     },
     {
       "term": "archive",
-      "members": 170,
+      "members": 173,
       "leftover": 1,
       "spread": 14,
       "share": 0.006,
@@ -359,39 +359,54 @@
     },
     {
       "term": "bot",
-      "members": 166,
-      "leftover": 3,
-      "spread": 16,
-      "share": 0.018,
+      "members": 172,
+      "leftover": 4,
+      "spread": 17,
+      "share": 0.023,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 172/17)",
+      "samples": [
+        "milancat-bot",
+        "dsh-bot-board",
+        "dsh-bot-crew"
+      ]
+    },
+    {
+      "term": "computer",
+      "members": 171,
+      "leftover": 0,
+      "spread": 14,
+      "share": 0,
       "channels": [
         "cross-cutting"
       ],
       "qualifies": "promotable",
-      "why": "spans 16 categories; promote by hand if it names a subject",
+      "why": "spans 14 categories; promote by hand if it names a subject",
       "samples": [
-        "milancat-bot",
-        "dsh-bot-board",
-        "dsh-go-bot-team"
+        "dsh-skydive-win",
+        "dsh-computer-use",
+        "dsh-computer-pro"
       ]
     },
     {
-      "term": "assistant",
-      "members": 164,
-      "leftover": 12,
-      "spread": 17,
-      "share": 0.073,
+      "term": "self",
+      "members": 171,
+      "leftover": 5,
+      "spread": 16,
+      "share": 0.029,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 12) or >=120 members across >=6 categories (has 164/17)",
+      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 171/16)",
       "samples": [
-        "dsh-assistant",
-        "dsh-prompt-assistant",
-        "dsh-sidebar-assistant"
+        "thoughtdag",
+        "dsh-self-review",
+        "dsh-model"
       ]
     },
     {
       "term": "team",
-      "members": 164,
+      "members": 169,
       "leftover": 2,
       "spread": 15,
       "share": 0.012,
@@ -407,60 +422,43 @@
       ]
     },
     {
-      "term": "compaction",
-      "members": 162,
-      "leftover": 7,
-      "spread": 10,
-      "share": 0.043,
+      "term": "assistant",
+      "members": 167,
+      "leftover": 6,
+      "spread": 17,
+      "share": 0.036,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 7) or >=120 members across >=6 categories (has 162/10)",
+      "why": "needs >=25 unclassified (has 6) or >=120 members across >=6 categories (has 167/17)",
       "samples": [
-        "dsh-qwen38-compaction-fix",
-        "dsh-auto-compaction#dsh-auto-compaction",
-        "dsh-compaction-route"
-      ]
-    },
-    {
-      "term": "computer",
-      "members": 162,
-      "leftover": 0,
-      "spread": 14,
-      "share": 0,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 14 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-computer-use",
-        "dsh-computer-pro",
-        "dsh-computer-use-en"
+        "dsh-assistant",
+        "dsh-prompt-assistant",
+        "dsh-sidebar-assistant"
       ]
     },
     {
       "term": "connect",
-      "members": 161,
-      "leftover": 3,
-      "spread": 14,
-      "share": 0.019,
+      "members": 165,
+      "leftover": 2,
+      "spread": 15,
+      "share": 0.012,
       "channels": [
         "cross-cutting"
       ],
       "qualifies": "promotable",
-      "why": "spans 14 categories; promote by hand if it names a subject",
+      "why": "spans 15 categories; promote by hand if it names a subject",
       "samples": [
         "dsh-whoop-easy-connect",
         "dsh-connect-credits",
-        "dsh-chatgpt-connect"
+        "dsh-kmt-connect"
       ]
     },
     {
       "term": "openai",
-      "members": 159,
-      "leftover": 1,
+      "members": 165,
+      "leftover": 2,
       "spread": 15,
-      "share": 0.006,
+      "share": 0.012,
       "channels": [
         "cross-cutting"
       ],
@@ -469,42 +467,42 @@
       "samples": [
         "dsh-plugin-openai-quota",
         "dsh-openai-oauth",
-        "dsh-workbuddy-trae-qoder-connect"
+        "dsh-model"
       ]
     },
     {
-      "term": "self",
-      "members": 158,
-      "leftover": 5,
-      "spread": 16,
-      "share": 0.032,
+      "term": "compaction",
+      "members": 163,
+      "leftover": 6,
+      "spread": 10,
+      "share": 0.037,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 158/16)",
+      "why": "needs >=25 unclassified (has 6) or >=120 members across >=6 categories (has 163/10)",
       "samples": [
-        "dsh-self-review",
-        "dsh-our-free-model",
-        "dsh-sub2api"
+        "dsh-qwen38-compaction-fix",
+        "dsh-auto-compaction#dsh-auto-compaction",
+        "dsh-compaction-route"
       ]
     },
     {
       "term": "board",
-      "members": 156,
-      "leftover": 8,
+      "members": 159,
+      "leftover": 6,
       "spread": 19,
-      "share": 0.051,
+      "share": 0.038,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 8) or >=120 members across >=6 categories (has 156/19)",
+      "why": "needs >=25 unclassified (has 6) or >=120 members across >=6 categories (has 159/19)",
       "samples": [
+        "inspiration-board",
         "dsh-design-board",
-        "dsh-teaching-board",
-        "dsh-project-board"
+        "dsh-teaching-board"
       ]
     },
     {
       "term": "effort",
-      "members": 149,
+      "members": 152,
       "leftover": 0,
       "spread": 11,
       "share": 0,
@@ -521,13 +519,13 @@
     },
     {
       "term": "turn",
-      "members": 149,
+      "members": 150,
       "leftover": 4,
       "spread": 17,
       "share": 0.027,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 149/17)",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 150/17)",
       "samples": [
         "dsh-empty-turn-guard",
         "dsh-turn-eta",
@@ -551,22 +549,37 @@
     },
     {
       "term": "design",
-      "members": 139,
+      "members": 145,
       "leftover": 3,
       "spread": 18,
-      "share": 0.022,
+      "share": 0.021,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 139/18)",
+      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 145/18)",
       "samples": [
         "dsh-design-board",
-        "frontend-ui-design-linter-domcraft#harness",
-        "better-design"
+        "dsh-ui-ux-pro-max",
+        "frontend-ui-design-linter-domcraft#harness"
+      ]
+    },
+    {
+      "term": "gateway",
+      "members": 140,
+      "leftover": 4,
+      "spread": 14,
+      "share": 0.029,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 140/14)",
+      "samples": [
+        "dsh-hub-oauth-gateway",
+        "dsh-gateway-wallet",
+        "dsh-multi-agent-gateway"
       ]
     },
     {
       "term": "persona",
-      "members": 136,
+      "members": 140,
       "leftover": 1,
       "spread": 17,
       "share": 0.007,
@@ -582,29 +595,76 @@
       ]
     },
     {
-      "term": "gateway",
-      "members": 133,
+      "term": "editor",
+      "members": 138,
       "leftover": 4,
-      "spread": 14,
-      "share": 0.03,
+      "spread": 19,
+      "share": 0.029,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 133/14)",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 138/19)",
       "samples": [
-        "dsh-hub-oauth-gateway",
-        "dsh-gateway-wallet",
-        "dsh-multi-agent-gateway"
+        "dsh-agents-md-editor",
+        "dock-editor",
+        "dsh-preset-editor"
+      ]
+    },
+    {
+      "term": "generation",
+      "members": 138,
+      "leftover": 9,
+      "spread": 18,
+      "share": 0.065,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 9) or >=120 members across >=6 categories (has 138/18)",
+      "samples": [
+        "dsh-design-studio",
+        "agent-plugin",
+        "dsh-generation"
+      ]
+    },
+    {
+      "term": "access",
+      "members": 137,
+      "leftover": 6,
+      "spread": 13,
+      "share": 0.044,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 6) or >=120 members across >=6 categories (has 137/13)",
+      "samples": [
+        "dsh-llm-governor",
+        "dsh-qq-access",
+        "dsh-wechat-access"
+      ]
+    },
+    {
+      "term": "long",
+      "members": 134,
+      "leftover": 1,
+      "spread": 12,
+      "share": 0.007,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 12 categories; promote by hand if it names a subject",
+      "samples": [
+        "dsh-long-message-fold",
+        "dsh-long-input-window",
+        "dsh-long-message-to-txt"
       ]
     },
     {
       "term": "gate",
-      "members": 132,
+      "members": 133,
       "leftover": 5,
       "spread": 15,
       "share": 0.038,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 132/15)",
+      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 133/15)",
       "samples": [
         "dsh-tool-gate",
         "dsh-tariff-gate",
@@ -612,23 +672,8 @@
       ]
     },
     {
-      "term": "generation",
-      "members": 130,
-      "leftover": 9,
-      "spread": 18,
-      "share": 0.069,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 9) or >=120 members across >=6 categories (has 130/18)",
-      "samples": [
-        "dsh-design-studio",
-        "dsh-generation",
-        "capital-generation"
-      ]
-    },
-    {
       "term": "plugins#dsh",
-      "members": 129,
+      "members": 130,
       "leftover": 0,
       "spread": 14,
       "share": 0,
@@ -644,33 +689,69 @@
       ]
     },
     {
-      "term": "editor",
-      "members": 128,
-      "leftover": 3,
-      "spread": 19,
-      "share": 0.023,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 128/19)",
+      "term": "protocol",
+      "members": 130,
+      "leftover": 0,
+      "spread": 16,
+      "share": 0,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 16 categories; promote by hand if it names a subject",
       "samples": [
-        "dsh-agents-md-editor",
-        "dock-editor",
-        "dsh-preset-editor"
+        "dsh-plugin-starlight-protocol",
+        "dsh-protocol-theme",
+        "dsh-model-protocol-matrix"
       ]
     },
     {
-      "term": "access",
-      "members": 127,
-      "leftover": 6,
-      "spread": 12,
-      "share": 0.047,
+      "term": "companion",
+      "members": 129,
+      "leftover": 8,
+      "spread": 17,
+      "share": 0.062,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 6) or >=120 members across >=6 categories (has 127/12)",
+      "why": "needs >=25 unclassified (has 8) or >=120 members across >=6 categories (has 129/17)",
       "samples": [
-        "dsh-llm-governor",
-        "dsh-qq-access",
-        "dsh-wechat-access"
+        "feiyu-chat-companion",
+        "dsh-pet-companion",
+        "dsh-im-companion"
+      ]
+    },
+    {
+      "term": "doctor",
+      "members": 129,
+      "leftover": 1,
+      "spread": 13,
+      "share": 0.008,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 13 categories; promote by hand if it names a subject",
+      "samples": [
+        "dsh-workspace-doctor",
+        "dsh-cache-doctor",
+        "dsh-framework-doctor"
+      ]
+    },
+    {
+      "term": "graph",
+      "members": 128,
+      "leftover": 1,
+      "spread": 13,
+      "share": 0.008,
+      "channels": [
+        "cross-cutting"
+      ],
+      "qualifies": "promotable",
+      "why": "spans 13 categories; promote by hand if it names a subject",
+      "samples": [
+        "thoughtdag",
+        "dsh-task-graph",
+        "dsh-plugin-execution-graph"
       ]
     },
     {
@@ -689,97 +770,14 @@
       ]
     },
     {
-      "term": "long",
-      "members": 124,
-      "leftover": 1,
-      "spread": 12,
-      "share": 0.008,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 12 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-long-message-fold",
-        "dsh-long-input-window",
-        "dsh-long-message-fold"
-      ]
-    },
-    {
-      "term": "companion",
-      "members": 123,
-      "leftover": 7,
-      "spread": 17,
-      "share": 0.057,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 7) or >=120 members across >=6 categories (has 123/17)",
-      "samples": [
-        "feiyu-chat-companion",
-        "dsh-pet-companion",
-        "dsh-im-companion"
-      ]
-    },
-    {
-      "term": "graph",
-      "members": 122,
-      "leftover": 1,
-      "spread": 13,
-      "share": 0.008,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 13 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-task-graph",
-        "dsh-plugin-execution-graph",
-        "dsh-workspace-graph"
-      ]
-    },
-    {
-      "term": "protocol",
-      "members": 122,
-      "leftover": 0,
-      "spread": 16,
-      "share": 0,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 16 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-plugin-starlight-protocol",
-        "dsh-protocol-theme",
-        "dsh-model-protocol-matrix"
-      ]
-    },
-    {
-      "term": "doctor",
-      "members": 121,
-      "leftover": 2,
-      "spread": 13,
-      "share": 0.017,
-      "channels": [
-        "cross-cutting"
-      ],
-      "qualifies": "promotable",
-      "why": "spans 13 categories; promote by hand if it names a subject",
-      "samples": [
-        "dsh-workspace-doctor",
-        "dsh-cache-doctor",
-        "dsh-framework-doctor"
-      ]
-    },
-    {
       "term": "message",
-      "members": 120,
+      "members": 125,
       "leftover": 3,
       "spread": 13,
-      "share": 0.025,
+      "share": 0.024,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 120/13)",
+      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 125/13)",
       "samples": [
         "dsh-edit-message",
         "dsh-message-preview",
@@ -788,28 +786,28 @@
     },
     {
       "term": "productivity",
-      "members": 119,
+      "members": 124,
       "leftover": 7,
       "spread": 19,
-      "share": 0.059,
+      "share": 0.056,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 7) or >=120 members across >=6 categories (has 119/19)",
+      "why": "needs >=25 unclassified (has 7) or >=120 members across >=6 categories (has 124/19)",
       "samples": [
-        "dsh-4quadrant-todo",
         "dsh-receipts",
-        "LittleChenLiya/teamlead"
+        "dsh-plugin-control-your-schedule",
+        "dxkjailbreak"
       ]
     },
     {
       "term": "media",
-      "members": 113,
-      "leftover": 8,
+      "members": 118,
+      "leftover": 9,
       "spread": 19,
-      "share": 0.071,
+      "share": 0.076,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 8) or >=120 members across >=6 categories (has 113/19)",
+      "why": "needs >=25 unclassified (has 9) or >=120 members across >=6 categories (has 118/19)",
       "samples": [
         "dsh-media-preview",
         "dsh-preview-media",
@@ -818,13 +816,13 @@
     },
     {
       "term": "antigravity",
-      "members": 112,
-      "leftover": 1,
+      "members": 116,
+      "leftover": 0,
       "spread": 13,
-      "share": 0.009,
+      "share": 0,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 1) or >=120 members across >=6 categories (has 112/13)",
+      "why": "needs >=25 unclassified (has 0) or >=120 members across >=6 categories (has 116/13)",
       "samples": [
         "dsh-antigravity-preset",
         "dsh-plugin-antigravity-agents",
@@ -833,13 +831,13 @@
     },
     {
       "term": "observability",
-      "members": 112,
+      "members": 114,
       "leftover": 0,
-      "spread": 15,
+      "spread": 14,
       "share": 0,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 0) or >=120 members across >=6 categories (has 112/15)",
+      "why": "needs >=25 unclassified (has 0) or >=120 members across >=6 categories (has 114/14)",
       "samples": [
         "my-dsh-plugins#dsh-my-observability",
         "dsh-context-provenance",
@@ -848,103 +846,43 @@
     },
     {
       "term": "reader",
-      "members": 109,
+      "members": 114,
       "leftover": 3,
       "spread": 18,
-      "share": 0.028,
+      "share": 0.026,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 109/18)",
+      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 114/18)",
       "samples": [
         "dsh-stealth-reader",
-        "dsh-novel-reader",
-        "dsh-cot-translation-reader"
+        "dsh-reader-obsidian-vaults",
+        "dsh-novel-reader"
       ]
     },
     {
       "term": "switch",
-      "members": 109,
+      "members": 112,
       "leftover": 5,
       "spread": 15,
-      "share": 0.046,
+      "share": 0.045,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 109/15)",
+      "why": "needs >=25 unclassified (has 5) or >=120 members across >=6 categories (has 112/15)",
       "samples": [
-        "dsh-vendor-quick-switch",
         "dsh-plan-switch",
-        "dsh-mode-switch"
-      ]
-    },
-    {
-      "term": "peak",
-      "members": 106,
-      "leftover": 2,
-      "spread": 12,
-      "share": 0.019,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 2) or >=120 members across >=6 categories (has 106/12)",
-      "samples": [
-        "chicheng-peak",
-        "dsh-peak-valley",
-        "dsh-peak-indicator"
-      ]
-    },
-    {
-      "term": "todo",
-      "members": 105,
-      "leftover": 3,
-      "spread": 13,
-      "share": 0.029,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 105/13)",
-      "samples": [
-        "dsh-todo-keeper",
-        "dsh-todo-float-ball-plus",
-        "dsh-todo-notes"
-      ]
-    },
-    {
-      "term": "handoff",
-      "members": 104,
-      "leftover": 1,
-      "spread": 12,
-      "share": 0.01,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 1) or >=120 members across >=6 categories (has 104/12)",
-      "samples": [
-        "dsh-budget-handoff",
-        "dsh-handoff-at-75",
-        "dsh-handoff-session"
-      ]
-    },
-    {
-      "term": "novel",
-      "members": 104,
-      "leftover": 4,
-      "spread": 14,
-      "share": 0.038,
-      "channels": [],
-      "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 104/14)",
-      "samples": [
-        "dsh-novel-wallpaper",
-        "dsh-novel-reader",
-        "dsh-moyu-novel"
+        "dsh-mode-switch",
+        "dsh-agent-preset-switch-ui"
       ]
     },
     {
       "term": "oauth",
-      "members": 103,
-      "leftover": 3,
+      "members": 111,
+      "leftover": 4,
       "spread": 15,
-      "share": 0.029,
+      "share": 0.036,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 103/15)",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 111/15)",
       "samples": [
         "dsh-hub-oauth-gateway",
         "dsh-antigravity-oauth",
@@ -953,17 +891,77 @@
     },
     {
       "term": "react",
-      "members": 103,
+      "members": 111,
       "leftover": 4,
       "spread": 17,
-      "share": 0.039,
+      "share": 0.036,
       "channels": [],
       "qualifies": "below-threshold",
-      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 103/17)",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 111/17)",
       "samples": [
         "dsh-TUI",
-        "dsh-diff-stat",
-        "marketingdashboard"
+        "thoughtdag",
+        "dsh-generative-ui"
+      ]
+    },
+    {
+      "term": "novel",
+      "members": 108,
+      "leftover": 4,
+      "spread": 14,
+      "share": 0.037,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 4) or >=120 members across >=6 categories (has 108/14)",
+      "samples": [
+        "dsh-novel-wallpaper",
+        "dsh-novel-reader",
+        "dsh-moyu-novel"
+      ]
+    },
+    {
+      "term": "term",
+      "members": 108,
+      "leftover": 1,
+      "spread": 9,
+      "share": 0.009,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 1) or >=120 members across >=6 categories (has 108/9)",
+      "samples": [
+        "dsh-term-glossary",
+        "dsh-term-lens",
+        "dsh-term-explainer"
+      ]
+    },
+    {
+      "term": "todo",
+      "members": 108,
+      "leftover": 3,
+      "spread": 14,
+      "share": 0.028,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 3) or >=120 members across >=6 categories (has 108/14)",
+      "samples": [
+        "dsh-todo-keeper",
+        "dsh-todo-float-ball-plus",
+        "dsh-todo-notes"
+      ]
+    },
+    {
+      "term": "handoff",
+      "members": 107,
+      "leftover": 1,
+      "spread": 12,
+      "share": 0.009,
+      "channels": [],
+      "qualifies": "below-threshold",
+      "why": "needs >=25 unclassified (has 1) or >=120 members across >=6 categories (has 107/12)",
+      "samples": [
+        "dsh-budget-handoff",
+        "dsh-handoff-at-75",
+        "dsh-handoff-session"
       ]
     }
   ]
