@@ -21,7 +21,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { SEED_SOURCES, HARVEST_SOURCES, discoverSources } from './sources.mjs'
 import { harvesterFor } from './harvest.mjs'
-import { normalize, betterRecord, byRank, UNCATEGORIZED } from './normalize.mjs'
+import { normalize, betterRecord, byRank, npmNameOfSpec, UNCATEGORIZED } from './normalize.mjs'
 import { CATEGORIES, GENERIC_CATEGORIES, categoryCounts, classify } from './classify.mjs'
 import {
   DEFAULT_OPTIONS as CATEGORY_OPTIONS, dictionaryFor, discoverCategories, loadLabels, loadState,
@@ -79,6 +79,7 @@ export async function runIngest({
 
   // ---------------------------------------------------------------- harvest
   const records = []
+  const npmKeywords = new Map()
   const sourceHealth = []
   let rawTotal = 0
 
@@ -92,9 +93,11 @@ export async function runIngest({
     rawTotal += result.items.length
     sourceHealth.push(health(source, result.ok, result.items.length, result.ms, result.error ?? null))
     if (!result.ok) log(`  ! ${result.error}`)
-    for (const { raw, sourceId, requireType } of result.items) {
+    for (const { raw, sourceId, requireType, keywords } of result.items) {
       const record = normalize(raw, sourceId, requireType, { discovered: discoveredRules })
-      if (record !== null) records.push(record)
+      if (record === null) continue
+      records.push(record)
+      if (Array.isArray(keywords)) npmKeywords.set(raw.npm, keywords)
     }
   }
 
@@ -372,6 +375,19 @@ export async function runIngest({
    */
   const { catalog: annotated, counts: qualityCounts } = annotateCatalog({ plugins: admitted.sort(byRank) })
   const plugins = annotated.plugins
+  // The winning catalog row may not be the npm hit. Add search terms only
+  // after admission, category discovery and scoring, by exact package name.
+  for (const plugin of plugins) {
+    const keywords = npmKeywords.get(npmNameOfSpec(plugin.npm))
+    if (!keywords) continue
+    const seen = new Set(plugin.topics.map(topic => topic.toLowerCase()))
+    for (const value of keywords.slice(0, 32)) {
+      const term = typeof value === 'string' ? value.trim() : ''
+      if (!term || term.length > 64 || seen.has(term.toLowerCase())) continue
+      seen.add(term.toLowerCase())
+      plugin.topics.push(term)
+    }
+  }
   const byKind = plugins.reduce((acc, p) => { acc[p.targetKind] = (acc[p.targetKind] ?? 0) + 1; return acc }, {})
   const multiSource = plugins.filter((p) => p.sources.length > 1).length
   const duplicatesCollapsed = records.length - classes.size

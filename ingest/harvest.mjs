@@ -114,6 +114,8 @@ export async function harvestNpmKeyword(source, { fetchImpl = fetch, log = () =>
         if (!pkg.name) continue
         items.push({
           sourceId: source.id,
+          // Keep registry search metadata separate from classification inputs.
+          keywords: pkg.keywords,
           raw: {
             name: pkg.name,
             npm: pkg.name,
